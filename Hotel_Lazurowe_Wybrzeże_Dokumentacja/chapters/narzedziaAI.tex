@@ -1,0 +1,74 @@
+\chapter{Wykorzystanie narzędzi AI w procesie projektowania interfejsu}
+
+\section{Wstęp do metodologii projektowej}
+W projekcie interfejsu systemu hotelowego „French Riviera” narzędzia oparte na sztucznej inteligencji zostały wykorzystane jako wsparcie procesu projektowego na wielu etapach realizacji. AI wspomagało tworzenie koncepcji wizualnych, generowanie materiałów graficznych, opracowanie wstępnych wersji elementów identyfikacji wizualnej oraz przygotowanie dokumentacji projektowej. Wykorzystanie modeli generatywnych pozwoliło przyspieszyć proces projektowania oraz zachować spójność stylistyczną zarówno warstwy wizualnej, jak i opisowej projektu.
+
+\section{Generowanie koncepcji wzorca wizualnego (Master View)}
+Kluczowym etapem prac było stworzenie pierwszego, wzorcowego widoku, który pomógł zdefiniować styl dla wszystkich modułów systemu. Do wygenerowania tej koncepcji wykorzystano narzędzie Chat GPT. 
+
+Głównym celem było uzyskanie spójnej wizji dotyczącej kolorystyki bazującej na odcieniach, które identyfikują się z nazwą hotelu, efektów przezroczystości oraz typografii. Wygenerowany obraz stał się fundamentem, na którym oparto późniejszą implementację w technologiach HTML oraz CSS. Dzięki temu zachowano jednolitość wizualną między wszystkimi widokami dedykowanymi dla gościa hotelowego oraz pozostałymi modułami personelu.
+
+\section{Wykorzystanie AI podczas tworzenia identyfikacji wizualnej}
+
+Narzędzia sztucznej inteligencji zostały wykorzystane również podczas opracowywania identyfikacji wizualnej projektu. W szczególności AI posłużyło do wygenerowania wstępnych koncepcji logo hotelu French Riviera. Otrzymane propozycje stanowiły punkt wyjścia do dalszych prac projektowych prowadzonych przez autorów.
+
+Wygenerowane projekty zostały następnie poddane ręcznej modyfikacji i dostosowane do przyjętego stylu wizualnego systemu. Pozwoliło to zachować pełną kontrolę nad finalnym wyglądem logo przy jednoczesnym wykorzystaniu AI jako narzędzia wspierającego proces kreatywny.
+
+Takie podejście umożliwiło szybsze opracowanie identyfikacji wizualnej projektu przy zachowaniu indywidualnego charakteru marki French Riviera.
+
+\section{Inżynieria zapytań (Prompt Engineering)}
+W celu uzyskania precyzyjnego rezultatu, przeprowadzono proces inżynierii zapytań. Poniżej przedstawiono treść autorskiego prompta, który posłużył do wygenerowania pierwszego widoku będącego wzorcem dla pozostałych.
+
+\begin{center}
+\fbox{
+\begin{minipage}{0.9\textwidth}
+\small
+\textbf{Treść zapytania (Prompt):} \\
+\itshape
+Słuchaj, potrzebuję zaprojektować nowoczesny interfejs na tablet, który będzie stał w pokoju w luksusowym hotelu nad morzem (styl French Riviera). To ma być tryb ciemny (dark mode), ale taki bardzo elegancki – głęboki granat wpadający w czerń, z takimi neonowymi, turkusowymi akcentami.
+
+Na samej górze chcę mieć logo "French Riviera" po lewej, numer pokoju na środku i datę wymeldowania z godziną po prawej. Pod spodem zrób duży, szeroki baner powitalny ze zdjęciem tarasu z widokiem na morze nocą – dużo ciepłych świateł, luksusowy klimat. Na tym banerze ma być napis "Witamy w French Riviera" i dwa przyciski: "Mój pokój" oraz "Kontakt z recepcją".
+
+Poniżej tego baneru potrzebuję cztery duże, kwadratowe kafle z zaokrąglonymi rogami i efektem szkła (glassmorphism): Room Service, Usługi pokojowe, Atrakcje i usługi oraz Mój pobyt. Pod każdą nazwą dodaj krótkie info, co tam można zrobić.
+
+Jeszcze niżej chcę sekcję "Szybkie akcje" z mniejszymi przyciskami w jednym rzędzie: czyste ręczniki, sprzątanie, minibar, usterka i recepcja. Na samym dole musimy mieć podgląd aktywnych zamówień, np. informację, że room service się przygotowuje albo że kort tenisowy jest zarezerwowany. Całość musi wyglądać bardzo czysto, profesjonalnie i luksusowo.
+\end{minipage}
+}
+\end{center}
+
+Dzięki zastosowaniu tak precyzyjnego opisu, narzędzie Chat GPT wygenerowało koncepcję graficzną, która w pełni oddała założony klimat \textit{French Riviera}. To właśnie ten obraz stał się punktem odniesienia podczas realizacji pozostałych widoków gościa oraz innych modułów systemu.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/first_generated_view.png}
+    \caption{Koncepcja wizualna wygenerowana na podstawie autorskiego prompta.}
+    \label{fig:ai_master_view}
+\end{figure}
+
+\newpage
+\section{Generowanie spójnych zasobów graficznych}
+Oprócz samej koncepcji układu, narzędzie Chat GPT zostało wykorzystane do stworzenia realistycznych i spójnych tematycznie zdjęć. Było to niezbędne, aby wypełnić sekcje takie jak \textit{Room Service} czy \textit{Atrakcje} wysokiej jakości obrazami, które idealnie komponują się z interfesjem i realistycznie przedstawiają wygląd usług hotelowych. Wykorzystanie AI pozwoliło uniknąć stosowania generycznych zdjęć o niespójnym oświetleniu i tonacji.
+
+Poniżej przedstawiono przykładowe rezultaty generowania zasobów graficznych, który zostały dostosowane i zaimplementowane w widokach aplikacji.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/assets/photos/Hero Section.png}
+    \caption{Przykładowy zasób graficzny wygenerowany przez AI na potrzeby systemu French Riviera.}
+    \label{fig:ai_generated_image}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/assets/photos/Fallback2.png}
+    \caption{Nawiązujący zasób graficzny wygenerowany przez AI na potrzeby systemu French Riviera.}
+    \label{fig:ai_generated_image}
+\end{figure}
+
+\section{Podsumowanie wykorzystania AI}
+
+Wykorzystanie sztucznej inteligencji znacząco usprawniło proces realizacji projektu French Riviera. Narzędzia AI zostały wykorzystane podczas tworzenia koncepcji wizualnych, generowania materiałów graficznych, opracowywania wstępnych wersji logo oraz przygotowywania dokumentacji projektowej.
+
+Sztuczna inteligencja wspierała również proces redagowania dokumentacji poprzez pomoc w zachowaniu spójnego stylu językowego oraz porządkowaniu opisów technicznych i projektowych. Dzięki temu możliwe było utrzymanie jednolitej formy całego opracowania.
+
+Należy jednak podkreślić, że AI pełniło wyłącznie funkcję narzędzia wspomagającego. Wszystkie decyzje projektowe, dobór funkcjonalności, projektowanie interfejsów, przygotowanie prototypów oraz implementacja widoków zostały wykonane przez autorów projektu.

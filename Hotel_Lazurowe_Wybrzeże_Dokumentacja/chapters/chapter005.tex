@@ -1,0 +1,154 @@
+\chapter{Implementacja wybranych widoków}
+
+\section{Założenia implementacyjne}
+
+Po zakończeniu etapu projektowania interfejsów w środowisku Figma wykonano implementację wybranych widoków aplikacji z wykorzystaniem technologii HTML5, CSS3 oraz JavaScript.
+
+Celem implementacji było zweryfikowanie poprawności opracowanego projektu graficznego oraz sprawdzenie możliwości odwzorowania przygotowanych wcześniej makiet i prototypów w działającym środowisku front-endowym. Szczególną uwagę poświęcono zachowaniu zgodności z przygotowanym Design Systemem, obejmującym kolorystykę, typografię, odstępy oraz komponenty interfejsu.
+
+Wszystkie zaimplementowane widoki zostały przygotowane zgodnie z założeniami Responsive Web Design (RWD), co umożliwia ich poprawne wyświetlanie na urządzeniach o różnych rozdzielczościach ekranu.
+
+\section{Wykorzystane technologie}
+
+Podczas implementacji wykorzystano technologie HTML5, CSS3 oraz JavaScript.
+
+\begin{itemize}
+    \item HTML5 odpowiada za strukturę dokumentów i budowę interfejsów użytkownika.
+    \item CSS3 wykorzystano do implementacji warstwy wizualnej, responsywności oraz odwzorowania Design Systemu opracowanego w środowisku Figma.
+    \item JavaScript zastosowano do obsługi interakcji użytkownika oraz dynamicznych elementów interfejsu.
+\end{itemize}
+
+\section{Struktura implementacji}
+Implementacja projektu została podzielona na niezależne moduły odpowiadające poszczególnym grupom użytkowników systemu. Każdy widok zawiera osobne pliki HTML, CSS oraz JavaScript odpowiedzialne za strukturę, wygląd oraz zachowanie interfejsu.
+
+\begin{verbatim}
+UI-project-french-riviera
+
+|-- assets
+|   |-- css
+|   \-- images
+|
+|-- guest-view
+|   |-- index.html
+|   |-- style.css
+|   \-- script.js
+|
+\-- mobile
+    \-- room-service
+        |-- html
+        |-- css
+        \-- js
+
+\end{verbatim}
+
+\section{Zaimplementowane widoki}
+
+\subsection{Widok Room Service (Gość hotelowy)}
+
+Widok Room Service został przygotowany z myślą o tabletach znajdujących się w pokojach hotelowych. Jego głównym zadaniem jest umożliwienie gościom składania zamówień gastronomicznych bez konieczności kontaktowania się z recepcją.
+
+Interfejs umożliwia przeglądanie dostępnych produktów, filtrowanie kategorii menu, dodawanie pozycji do koszyka oraz składanie zamówień bezpośrednio z poziomu pokoju hotelowego.
+
+Podczas implementacji zachowano wszystkie założenia wizualne opracowane wcześniej w środowisku Figma, w tym wykorzystanie ciemnego motywu kolorystycznego, typografii oraz systemu komponentów.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/implementacja/roomservice.png}
+    \caption{Implementacja dashboardu gościa hotelowego}
+\end{figure}
+
+\subsection{Widok Housekeeping (Aplikacja mobilna)}
+
+Drugim zaimplementowanym modułem jest interfejs przeznaczony dla personelu housekeepingu. Widok został zaprojektowany z myślą o urządzeniach mobilnych wykorzystywanych przez pracowników hotelu podczas wykonywania codziennych obowiązków.
+
+Interfejs umożliwia przeglądanie listy przydzielonych zadań, monitorowanie statusu pokoi oraz aktualizację postępu realizowanych prac. Układ aplikacji został zoptymalizowany pod kątem obsługi na ekranach smartfonów, zapewniając szybki dostęp do najważniejszych funkcji.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/implementacja/housekeeping.png}
+    \caption{Implementacja widoku housekeepingu}
+\end{figure}
+
+\subsection{Widok Recepcji}
+
+Widok recepcji został przygotowany z myślą o stanowiskach komputerowych wykorzystywanych przez pracowników recepcji. Interfejs zapewnia szybki dostęp do informacji o pokojach, aktualnych rezerwacjach oraz stanie obłożenia hotelu.
+
+Główny ekran recepcji zawiera zestawienie liczby pokoi wolnych, zajętych, oczekujących na sprzątanie oraz wymagających interwencji technicznej. Pokoje przedstawiono w postaci czytelnych kart oznaczonych odpowiednimi kolorami statusów. Po wybraniu pokoju w bocznym panelu wyświetlane są szczegółowe informacje dotyczące gościa, terminu pobytu, aktywnych zgłoszeń oraz wykupionych usług.
+
+Interfejs umożliwia również filtrowanie pokoi według numeru piętra, liczby gości oraz typu pokoju. Dodatkowo pracownik recepcji może wyszukać konkretny pokój lub gościa za pomocą pola wyszukiwania znajdującego się w górnej części widoku.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/views/reception/recepcja.png}
+    \caption{Implementacja głównego panelu recepcji}
+    \label{fig:implementacja-recepcja}
+\end{figure}
+
+Jednym z najważniejszych procesów obsługiwanych przez moduł recepcji jest zameldowanie gościa. Formularz check-in prezentuje dane rezerwacji, informacje kontaktowe gościa, szczegóły pobytu, wybrane usługi dodatkowe oraz stan płatności. Przed zatwierdzeniem zameldowania pracownik może zweryfikować lub uzupełnić dane gościa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/views/reception/recep_in.png}
+    \caption{Implementacja formularza zameldowania gościa}
+    \label{fig:implementacja-check-in}
+\end{figure}
+
+Moduł obsługuje również proces wymeldowania. Formularz check-out zawiera podsumowanie pobytu, informacje o wykorzystanych usługach, wysokość należności oraz wybraną metodę płatności. Po potwierdzeniu wymeldowania status pokoju zostaje zmieniony na wymagający sprzątania, dzięki czemu informacja może zostać przekazana do działu housekeepingu.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/views/reception/recep_out.png}
+    \caption{Implementacja formularza wymeldowania gościa}
+    \label{fig:implementacja-check-out}
+\end{figure}
+
+\newpage
+\subsection{Widok Menadżera}
+
+Widok menadżera stanowi centralny panel zarządzania obiektem. Interfejs umożliwia monitorowanie pracy poszczególnych działów hotelu, analizę bieżących danych operacyjnych oraz podejmowanie decyzji związanych z organizacją pracy personelu.
+
+Główny panel prezentuje najważniejsze informacje dotyczące liczby pracowników znajdujących się obecnie na zmianie, liczby realizowanych zadań, zmian zaplanowanych na dany dzień oraz krytycznych uwag wymagających reakcji. W sekcji przeglądu działów przedstawiono aktualną obsadę, liczbę aktywnych spraw oraz informacje o problemach występujących w poszczególnych działach hotelu.
+
+Zastosowanie kolorystycznych oznaczeń pozwala szybko rozróżnić informacje standardowe, ostrzeżenia oraz sytuacje krytyczne. Dzięki temu menadżer może łatwo zidentyfikować działy wymagające dodatkowego wsparcia lub podjęcia natychmiastowej interwencji.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/views/menager/menager.png}
+    \caption{Implementacja głównego panelu menadżera}
+    \label{fig:implementacja-menadzer}
+\end{figure}
+
+Kolejnym elementem modułu jest harmonogram pracy personelu. Widok przedstawia zmiany pracowników w formie osi czasu, z podziałem na godziny oraz poszczególne działy hotelu. Każdy dział został oznaczony odrębnym kolorem, co zwiększa czytelność harmonogramu.
+
+Po wybraniu konkretnej zmiany w panelu bocznym prezentowane są szczegółowe informacje dotyczące pracownika, działu, daty, godzin rozpoczęcia i zakończenia pracy, statusu oraz dodatkowej notatki. Widok umożliwia również przechodzenie pomiędzy kolejnymi dniami harmonogramu.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/views/menager/harmonogram.png}
+    \caption{Implementacja harmonogramu pracy personelu}
+    \label{fig:implementacja-harmonogram}
+\end{figure}
+
+Moduł menadżera zawiera także listę pracowników. Widok prezentuje podstawowe informacje o zatrudnionych osobach, takie jak imię i nazwisko, dział, aktualny status, godziny zmiany, numer telefonu oraz wynagrodzenie.
+
+W górnej części ekranu umieszczono podsumowanie liczby wszystkich pracowników, osób znajdujących się na zmianie, pracowników mających dzień wolny oraz osób przebywających na urlopie. Dostępna jest również wyszukiwarka umożliwiająca szybkie odnalezienie konkretnego pracownika.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/views/menager/pracownicy.png}
+    \caption{Implementacja widoku listy pracowników}
+    \label{fig:implementacja-pracownicy}
+\end{figure}
+
+\newpage
+\section{Responsywność interfejsów}
+
+Podczas implementacji wszystkich widoków zastosowano zasady Responsive Web Design (RWD). Interfejsy zostały dostosowane do urządzeń docelowych, dla których zostały zaprojektowane, obejmujących komputery stacjonarne, tablety oraz smartfony.
+
+Wykorzystanie elastycznych układów, skalowalnych komponentów oraz odpowiednio dobranych punktów przełamania (breakpoints) pozwoliło zachować wysoką użyteczność aplikacji niezależnie od rozdzielczości ekranu. Przeprowadzone testy potwierdziły poprawne działanie wszystkich zaimplementowanych widoków na urządzeniach odpowiadających ich docelowym zastosowaniom.
+
+\section{Podsumowanie}
+
+Przeprowadzona implementacja pozwoliła zweryfikować możliwość odwzorowania przygotowanych wcześniej projektów interfejsów w środowisku przeglądarkowym. Wszystkie zaimplementowane widoki zachowują zgodność z opracowanym Design Systemem oraz odpowiadają założeniom funkcjonalnym przedstawionym na etapie projektowania w środowisku Figma.
+
+Zastosowanie technologii HTML5, CSS3 oraz JavaScript umożliwiło stworzenie responsywnych interfejsów użytkownika przeznaczonych dla różnych grup odbiorców systemu French Riviera. Otrzymane rezultaty potwierdziły poprawność przyjętych założeń projektowych oraz skuteczność wykorzystanego procesu projektowania UX/UI.

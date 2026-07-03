@@ -1,3 +1,51 @@
-\begin{thebibliography}{}
+\begin{thebibliography}{1}
+
+\bibitem{lucide}
+Lucide Contributors.
+\newblock Zestaw ikon wykorzystanych w projekcie french riviera, 2026.
+\newblock Biblioteka ikon wykorzystana podczas projektowania interfejsów
+  użytkownika.
+
+\bibitem{cormorant_garamond}
+Google Fonts.
+\newblock Cormorant garamond font family, 2026.
+\newblock Rodzina czcionek wykorzystana w identyfikacji wizualnej oraz
+  elementach premium projektu.
+
+\bibitem{inter_font}
+Google Fonts.
+\newblock Inter font family, 2026.
+\newblock Podstawowa rodzina czcionek wykorzystana w interfejsach użytkownika.
+
+\bibitem{playfair_display}
+Google Fonts.
+\newblock Playfair display font family, 2026.
+\newblock Rodzina czcionek wykorzystana w nagłówkach projektu.
+
+\bibitem{figma}
+Figma Inc.
+\newblock Projektowanie interfejsów użytkownika systemu french riviera, 2026.
+\newblock Narzędzie wykorzystane do tworzenia makiet, prototypów oraz Design
+  Systemu projektu.
+
+\bibitem{materials_lab}
+Marcin Mrukowicz.
+\newblock Materiały dydaktyczne z przedmiotu projektowanie interfejsów
+  użytkownika, 2026.
+\newblock Materiały laboratoryjne wykorzystane podczas realizacji projektu.
+
+\bibitem{chatgpt}
+OpenAI.
+\newblock Wsparcie procesu projektowania interfejsów użytkownika oraz
+  generowanie materiałów graficznych na potrzeby projektu french riviera,
+  2026.
+\newblock Wykorzystano podczas opracowywania dokumentacji, generowania grafik
+  oraz konsultacji rozwiązań projektowych.
+
+\bibitem{materials_lecture}
+Wiesław Paja.
+\newblock Materiały dydaktyczne z przedmiotu projektowanie interfejsów
+  użytkownika, 2026.
+\newblock Materiały wykładowe wykorzystane podczas realizacji projektu.
 
 \end{thebibliography}

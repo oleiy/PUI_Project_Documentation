@@ -1,156 +1,105 @@
-\chapter{Identyfikacja wizualna i Design System}
+\chapter{Projekt interfejsu użytkownika w środowisku Figma}
 
-\section{Specyfikacja palety barw systemu}
-Paleta barw systemu „French Riviera” została zaprojektowana w celu zapewnienia maksymalnej czytelności w trybie ciemnym przy zachowaniu luksusowego charakteru marki.
+\section{Narzędzie Figma}
 
-% --- DEFINICJE WSZYSTKICH KOLORÓW ---
-\definecolor{bgColorPrimary}{HTML}{0B1220}
-\definecolor{bgColorSecondary}{HTML}{111827}
-\definecolor{bgColorTertiary}{HTML}{172033}
-\definecolor{bgColorCard}{HTML}{1B263B}
-\definecolor{bgColorElevated}{HTML}{243047}
-\definecolor{bgColorOverlay}{HTML}{06101B}
+Figma jest internetowym narzędziem do projektowania interfejsów użytkownika (UI) oraz prototypowania doświadczeń użytkownika (UX). Umożliwia tworzenie makiet, projektów wysokiej wierności, interaktywnych prototypów oraz współpracę wielu projektantów w czasie rzeczywistym.
 
-\definecolor{brandColorPrimary}{HTML}{2EC5E8}
-\definecolor{brandColorSecondary}{HTML}{7DDDF0}
-\definecolor{brandColorHover}{HTML}{21B6D8}
-\definecolor{brandColorActive}{HTML}{169AB8}
+W ramach realizacji projektu French Riviera narzędzie Figma zostało wykorzystane do zaprojektowania kompletnego ekosystemu interfejsów użytkownika przeznaczonych dla wszystkich grup użytkowników systemu. Opracowane widoki stanowiły podstawę do późniejszej implementacji wybranych ekranów w technologiach HTML, CSS oraz JavaScript.
 
-\definecolor{textColorPrimary}{HTML}{F5F7FA}
-\definecolor{textColorSecondary}{HTML}{B8C1CC}
-\definecolor{textColorTertiary}{HTML}{7E8A9A}
-\definecolor{textColorInverse}{HTML}{0B1220}
-\definecolor{textColorAccent}{HTML}{2EC5E8}
-\definecolor{textColorDisabled}{HTML}{5E6A78}
+\section{Organizacja projektu w środowisku Figma}
 
-\definecolor{borderColorSubtle}{HTML}{FFFFFF}
-\definecolor{borderColorStrong}{HTML}{3A475C}
-\definecolor{borderColorAccent}{HTML}{2EC5E8}
+W celu zachowania przejrzystości projektu oraz usprawnienia procesu projektowania interfejsów użytkownika, cały projekt został podzielony na odrębne sekcje (\textit{Pages}) w środowisku Figma. Każda sekcja odpowiada jednej grupie użytkowników systemu French Riviera i zawiera komplet ekranów oraz komponentów wykorzystywanych przez daną rolę.
 
-\definecolor{statusSuccessBg}{HTML}{163528}
-\definecolor{statusSuccessText}{HTML}{7EE2A8}
-\definecolor{statusSuccessBorder}{HTML}{2E8F5A}
+Takie podejście pozwoliło na uporządkowanie projektu, łatwiejsze zarządzanie widokami oraz zachowanie spójności pomiędzy poszczególnymi modułami systemu. Dodatkowo umożliwiło niezależne rozwijanie interfejsów dla różnych urządzeń końcowych, takich jak tablety pokojowe, aplikacje mobilne dla personelu oraz panele administracyjne dostępne z poziomu komputera.
 
-\definecolor{statusWarningBg}{HTML}{3A2B14}
-\definecolor{statusWarningText}{HTML}{F5C56B}
-\definecolor{statusWarningBorder}{HTML}{B98928}
+W ramach projektu utworzono następujące sekcje:
 
-\definecolor{statusErrorBg}{HTML}{3A1C22}
-\definecolor{statusErrorText}{HTML}{FF8A9B}
-\definecolor{statusErrorBorder}{HTML}{C94B63}
+\begin{itemize}
+    \item Widok gościa hotelowego,
+    \item Widok obsługi hotelowej (Housekeeping),
+    \item Widok konserwatora (Maintenance),
+    \item Widok recepcji,
+    \item Widok kuchni (Kitchen / Room Service),
+    \item Widok managera,
+    \item Widok administratora.
+\end{itemize}
 
-\definecolor{statusInfoBg}{HTML}{102C36}
-\definecolor{statusInfoText}{HTML}{79D9F0}
-\definecolor{statusInfoBorder}{HTML}{2EC5E8}
+\newpage
 
-\definecolor{roleGuest}{HTML}{2EC5E8}
-\definecolor{roleHouse}{HTML}{7EE2A8}
-\definecolor{roleRecep}{HTML}{B8C1CC}
-\definecolor{roleKitchen}{HTML}{F5C56B}
-\definecolor{roleAdmin}{HTML}{A78BFA}
-\definecolor{roleManager}{HTML}{60A5FA}
-\definecolor{roleMaint}{HTML}{F59E0B}
+\section{Widok gościa hotelowego}
 
-\subsection{Warstwy tła (Surface \& Background)}
-Zestaw zmiennych kolorystycznych używanych do wyświetlania powierzchni aplikacji, sekcji, kart oraz okien modalnych.
+Moduł przeznaczony dla osób zameldowanych w hotelu. Umożliwia korzystanie z usług hotelowych, składanie zamówień gastronomicznych, zgłaszanie potrzeb serwisowych, przeglądanie atrakcji oraz kontakt z recepcją.
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|l|p{6.5cm}|}
-\hline
-\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
-\/color\/bg\/primary & {\color{bgColorPrimary}\rule{0.8cm}{0.4cm}} & \#0B1220 & Główne tło aplikacji. \\ \hline
-\/color\/bg\/secondary & {\color{bgColorSecondary}\rule{0.8cm}{0.4cm}} & \#111827 & Sekcje pomocnicze i menu. \\ \hline
-\/color\/bg\/tertisiary & {\color{bgColorTertiary}\rule{0.8cm}{0.4cm}} & \#172033 & Trzecia warstwa głębi. \\ \hline
-\/color\/bg\/card & {\color{bgColorCard}\rule{0.8cm}{0.4cm}} & \#1B263B & Kontenery kart UI. \\ \hline
-\/color\/bg\/elevated & {\color{bgColorElevated}\rule{0.8cm}{0.4cm}} & \#243047 & Elementy wysunięte (modale). \\ \hline
-\/color\/bg\/overlay & {\color{bgColorOverlay}\rule{0.8cm}{0.4cm}} & \#06101B & Warstwy nakładek pod oknami. \\ \hline
-\end{tabular}
-\end{table}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_goscia.png}
+    \caption{Widoki modułu gościa hotelowego zaprojektowane w środowisku Figma}
+\end{figure}
 
-\subsection{Kolory marki i akcenty (Brand)}
-Główne kolory marki i akcenty inspirowane są morzem i tożsamością hotelu klasy premium.
+\section{Widok obsługi hotelowej}
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|l|l|}
-\hline
-\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
-\/color\/brand\/primary & {\color{brandColorPrimary}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Główny kolor akcji (CTA). \\ \hline
-\/color\/brand\/secondary & {\color{brandColorSecondary}\rule{0.8cm}{0.4cm}} & \#7DDDF0 & Akcenty drugorzędne. \\ \hline
-\/color\/brand\/hover & {\color{brandColorHover}\rule{0.8cm}{0.4cm}} & \#21B6D8 & Stan najechania (Hover). \\ \hline
-\/color\/brand\/active & {\color{brandColorActive}\rule{0.8cm}{0.4cm}} & \#169AB8 & Stan kliknięcia (Active). \\ \hline
-\/color\/brand\/soft & {\color{brandColorPrimary}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Delikatne podświetlenia. \\ \hline
-\end{tabular}
-\end{table}
+Interfejs mobilny przeznaczony dla personelu Housekeeping. Umożliwia zarządzanie zadaniami związanymi z utrzymaniem czystości pokoi, aktualizację statusów realizacji oraz przekazywanie zgłoszeń do innych działów.
 
-\subsection{Typografia i hierarchia tekstu (Text)}
-Hierarchia tekstu dla treści podstawowej, pomocniczej oraz metadanych.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_obslugi_hotelowej.png}
+    \caption{Widoki modułu Housekeeping zaprojektowane w środowisku Figma}
+\end{figure}
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|l|p{6.5cm}|}
-\hline
-\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
-\/color\/text\/primary & {\color{textColorPrimary}\rule{0.8cm}{0.4cm}} & \#F5F7FA & Główna treść i tytuły. \\ \hline
-\/color\/text\/secondary & {\color{textColorSecondary}\rule{0.8cm}{0.4cm}} & \#B8C1CC & Teksty pomocnicze. \\ \hline
-\/color\/text\/tertiary & {\color{textColorTertiary}\rule{0.8cm}{0.4cm}} & \#7E8A9A & Metadane i czas. \\ \hline
-\/color\/text\/inverse & {\color{textColorInverse}\rule{0.8cm}{0.4cm}} & \#0B1220 & Tekst na jasnych akcentach. \\ \hline
-\/color\/text\/accent & {\color{textColorAccent}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Linki i wyróżnienia. \\ \hline
-\/color\/text\/disabled & {\color{textColorDisabled}\rule{0.8cm}{0.4cm}} & \#5E6A78 & Stany nieaktywne. \\ \hline
-\end{tabular}
-\end{table}
+\section{Widok konserwatora}
 
-\subsection{Obramowania i separatory (Borders)}
-Kolory obramowania używane dla kart, danych wejściowych i separatorów.
+Moduł mobilny przeznaczony dla działu technicznego odpowiedzialnego za usuwanie usterek. Interfejs umożliwia przegląd zgłoszeń, monitorowanie ich statusów oraz dokumentowanie wykonanych prac.
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|l|l|}
-\hline
-\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
-\/color\/border\/subtle & {\color{borderColorSubtle}\rule{0.8cm}{0.4cm}} & \#FFFFFF & Delikatne linie. \\ \hline
-\/color\/border\/default & {\color{borderColorSubtle}\rule{0.8cm}{0.4cm}} & \#FFFFFF & Podziały sekcji. \\ \hline
-\/color\/border\/strong & {\color{borderColorStrong}\rule{0.8cm}{0.4cm}} & \#3A475C & Krawędzie kontenerów. \\ \hline
-\/color\/border\/accent & {\color{borderColorAccent}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Fokus i wybór. \\ \hline
-\end{tabular}
-\end{table}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_konsewatora_hotelu.png}
+    \caption{Widoki modułu Maintenance zaprojektowane w środowisku Figma}
+\end{figure}
 
-\subsection{System statusów (Status Feedback)}
-Kolory informacji zwrotnej używane dla stanów powodzenia, ostrzeżenia i błędu.
+\section{Widok recepcji}
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|c|c|l|}
-\hline
-\textbf{Typ statusu} & \textbf{Tło} & \textbf{Tekst} & \textbf{Bord.} & \textbf{Kod HEX (Tekst)} \\ \hline
-Success & \colorbox{statusSuccessBg}{\phantom{XX}} & \colorbox{statusSuccessText}{\phantom{XX}} & \colorbox{statusSuccessBorder}{\phantom{XX}} & \#7EE2A8 \\ \hline
-Warning & \colorbox{statusWarningBg}{\phantom{XX}} & \colorbox{statusWarningText}{\phantom{XX}} & \colorbox{statusWarningBorder}{\phantom{XX}} & \#F5C56B \\ \hline
-Error & \colorbox{statusErrorBg}{\phantom{XX}} & \colorbox{statusErrorText}{\phantom{XX}} & \colorbox{statusErrorBorder}{\phantom{XX}} & \#FF8A9B \\ \hline
-Info & \colorbox{statusInfoBg}{\phantom{XX}} & \colorbox{statusInfoText}{\phantom{XX}} & \colorbox{statusInfoBorder}{\phantom{XX}} & \#79D9F0 \\ \hline
-\end{tabular}
-\end{table}
+Panel operacyjny wykorzystywany przez recepcję hotelu. Umożliwia monitorowanie obłożenia pokoi, realizację procesu zameldowania i wymeldowania oraz komunikację z gośćmi.
 
-\subsection{Wskaźniki ról użytkowników (Role Indicators)}
-Kolory wskaźników ról stosowane w elementach przypisanych do działów hotelu.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_recepcji.png}
+    \caption{Widoki modułu recepcji zaprojektowane w środowisku Figma}
+\end{figure}
 
-\begin{table}[H]
-\centering
-\small
-\begin{tabular}{|l|c|l|l|}
-\hline
-\textbf{Token Roli} & \textbf{Próbka} & \textbf{HEX} & \textbf{Dział} \\ \hline
-\/color\/role\/guest & {\color{roleGuest}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Gość. \\ \hline
-\/color\/role\/housekeeping & {\color{roleHouse}\rule{0.8cm}{0.3cm}} & \#7EE2A8 & Sprzątanie. \\ \hline
-\/color\/role\/reception & {\color{roleRecep}\rule{0.8cm}{0.4cm}} & \#B8C1CC & Recepcja. \\ \hline
-\/color\/role\/kitchen & {\color{roleKitchen}\rule{0.8cm}{0.4cm}} & \#F5C56B & Kuchnia. \\ \hline
-\/color\/role\/admin & {\color{roleAdmin}\rule{0.8cm}{0.4cm}} & \#A78BFA & Admin. \\ \hline
-\/color\/role\/manager & {\color{roleManager}\rule{0.8cm}{0.4cm}} & \#60A5FA & Manager. \\ \hline
-\/color\/role\/maintenance & {\color{roleMaint}\rule{0.8cm}{0.4cm}} & \#F59E0B & Konserwacja. \\ \hline
-\end{tabular}
-\end{table}
+\section{Widok kuchni}
+
+Moduł wspierający obsługę zamówień gastronomicznych składanych przez gości hotelowych. Interfejs pozwala na filtrowanie zamówień, śledzenie czasu realizacji oraz aktualizację statusów przygotowywanych posiłków.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_kuchnii.png}
+    \caption{Widoki modułu kuchni zaprojektowane w środowisku Figma}
+\end{figure}
+
+\section{Widok manadżera}
+
+Panel zarządczy przeznaczony dla kadry kierowniczej. Umożliwia monitorowanie pracy poszczególnych działów, zarządzanie personelem oraz planowanie harmonogramów pracy.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_menadzera.png}
+    \caption{Widoki modułu managera zaprojektowane w środowisku Figma}
+\end{figure}
+
+\section{Widok administratora}
+
+Moduł administracyjny odpowiedzialny za zarządzanie użytkownikami oraz konfiguracją systemu. Administrator posiada najwyższy poziom uprawnień i możliwość zarządzania dostępem do wszystkich funkcjonalności platformy.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figma/widok_admina.png}
+    \caption{Widoki modułu administratora zaprojektowane w środowisku Figma}
+\end{figure}
+
+\section{Podsumowanie}
+
+Przygotowany projekt w środowisku Figma obejmuje komplet interfejsów użytkownika niezbędnych do obsługi wszystkich kluczowych procesów realizowanych w systemie French Riviera. Każda grupa użytkowników otrzymała dedykowany zestaw ekranów dostosowanych do wykonywanych zadań oraz wykorzystywanego urządzenia końcowego.
+
+Zastosowany podział projektu na odrębne sekcje (\textit{Pages}) pozwolił na zachowanie przejrzystej struktury oraz efektywne zarządzanie dużą liczbą widoków. Dzięki temu możliwe było utrzymanie spójności wizualnej i funkcjonalnej pomiędzy wszystkimi modułami systemu.
+
+Opracowane projekty stanowiły podstawę do przygotowania interaktywnych prototypów oraz implementacji wybranych widoków z wykorzystaniem technologii HTML, CSS oraz JavaScript, opisanych w dalszej części dokumentacji.

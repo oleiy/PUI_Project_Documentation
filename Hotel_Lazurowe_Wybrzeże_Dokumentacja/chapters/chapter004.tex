@@ -1,0 +1,253 @@
+\chapter{Motyw wizualny i system projektowy}
+
+\section{Założenia wizualne projektu}
+
+Projekt French Riviera został opracowany z myślą o stworzeniu nowoczesnego, eleganckiego oraz intuicyjnego środowiska pracy dla wszystkich grup użytkowników systemu. Inspiracją dla identyfikacji wizualnej były współczesne systemy zarządzania obiektami hotelowymi klasy premium.
+
+Głównym założeniem było połączenie wysokiej czytelności interfejsu z estetyką kojarzoną z luksusowymi hotelami. W projekcie zastosowano ciemny motyw kolorystyczny, który podkreśla ekskluzywny charakter marki oraz pozwala ograniczyć zmęczenie wzroku podczas długotrwałej pracy z systemem.
+
+\section{Logo projektu}
+
+Na potrzeby projektu French Riviera przygotowano dedykowane logo identyfikujące system oraz markę hotelu. Podczas procesu projektowego wykorzystano narzędzia sztucznej inteligencji do wygenerowania wstępnych koncepcji graficznych, które stanowiły inspirację dla dalszych prac projektowych.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.3\textwidth]{figures/motyw/Logo Mark.png}
+    \caption{Logo projektu French Riviera}
+\end{figure}
+
+Wygenerowane propozycje zostały następnie poddane ręcznej modyfikacji przez autorów projektu. Ostateczna wersja logo została dostosowana do przyjętej identyfikacji wizualnej systemu, kolorystyki interfejsów oraz charakteru luksusowego obiektu hotelowego.
+
+Logo wykorzystuje monogram „FR”, będący skrótem nazwy \textit{French Riviera}. Zastosowana kolorystyka nawiązuje do głównych barw projektu, natomiast minimalistyczna forma zapewnia czytelność zarówno w interfejsach desktopowych, jak i mobilnych.
+
+\section{Paleta kolorystyczna}
+
+W projekcie zastosowano ciemny motyw kolorystyczny (\textit{Dark Theme}), który został dobrany z myślą o nowoczesnym charakterze systemu oraz komforcie pracy użytkowników. Dominującymi kolorami są odcienie granatu, grafitu i ciemnego błękitu, stanowiące tło dla wszystkich modułów systemu.
+
+Na potrzeby projektu przygotowano zestaw zmiennych kolorystycznych (Design Tokens) wykorzystywanych podczas projektowania interfejsów w środowisku Figma. Kolory zostały podzielone na pięć głównych grup: tła aplikacji, kolory marki, typografię, statusy systemowe oraz identyfikację poszczególnych ról użytkowników. Takie podejście pozwoliło zachować spójność wizualną wszystkich modułów systemu French Riviera.
+
+\subsection{Warstwy tła (Surface \& Background)}
+
+Zestaw zmiennych kolorystycznych używanych do wyświetlania powierzchni aplikacji, sekcji, kart oraz okien modalnych.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|l|p{6.5cm}|}
+\hline
+\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
+\/color\/bg\/primary & {\color{bgPrimary}\rule{0.8cm}{0.4cm}} & \#0B1220 & Główne tło aplikacji. \\ \hline
+\/color\/bg\/secondary & {\color{bgSecondary}\rule{0.8cm}{0.4cm}} & \#111827 & Sekcje pomocnicze i menu. \\ \hline
+\/color\/bg\/tertiary & {\color{bgTertiary}\rule{0.8cm}{0.4cm}} & \#172033 & Trzecia warstwa głębi. \\ \hline
+\/color\/bg\/card & {\color{bgCard}\rule{0.8cm}{0.4cm}} & \#1B263B & Kontenery kart UI. \\ \hline
+\/color\/bg\/elevated & {\color{bgElevated}\rule{0.8cm}{0.4cm}} & \#243047 & Elementy wysunięte, np. modale. \\ \hline
+\/color\/bg\/overlay & {\color{bgOverlay}\rule{0.8cm}{0.4cm}} & \#06101B & Warstwy nakładek pod oknami modalnymi. \\ \hline
+\end{tabular}
+\caption{Warstwy tła wykorzystane w projekcie}
+\end{table}
+
+
+\subsection{Kolory marki i akcenty (Brand)}
+
+Główne kolory marki i akcenty inspirowane są nadmorskim charakterem hotelu oraz identyfikacją wizualną obiektu klasy premium.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|l|p{6.5cm}|}
+\hline
+\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
+\/color\/brand\/primary & {\color{brandPrimary}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Główny kolor akcji oraz elementów aktywnych. \\ \hline
+\/color\/brand\/secondary & {\color{brandSecondary}\rule{0.8cm}{0.4cm}} & \#7DDDF0 & Akcenty drugorzędne oraz elementy wspierające. \\ \hline
+\/color\/brand\/hover & {\color{brandHover}\rule{0.8cm}{0.4cm}} & \#21B6D8 & Stan najechania kursorem. \\ \hline
+\/color\/brand\/active & {\color{brandActive}\rule{0.8cm}{0.4cm}} & \#169AB8 & Stan aktywny lub kliknięty komponentu. \\ \hline
+\/color\/brand\/soft & {\color{brandPrimary}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Delikatne podświetlenia i tła akcentujące. \\ \hline
+\end{tabular}
+\caption{Kolory marki i akcenty systemu}
+\end{table}
+
+
+\subsection{Typografia i hierarchia tekstu (Text)}
+
+Kolory tekstu zostały dobrane tak, aby zapewnić wysoką czytelność w ciemnym motywie interfejsu. Poszczególne odcienie pozwalają budować hierarchię informacji: od nagłówków i treści głównej, przez opisy pomocnicze, aż po metadane i stany nieaktywne.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|l|p{6.5cm}|}
+\hline
+\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
+\/color\/text\/primary & {\color{textPrimary}\rule{0.8cm}{0.4cm}} & \#F5F7FA & Główna treść, tytuły i najważniejsze informacje. \\ \hline
+\/color\/text\/secondary & {\color{textSecondary}\rule{0.8cm}{0.4cm}} & \#B8C1CC & Teksty pomocnicze oraz opisy. \\ \hline
+\/color\/text\/tertiary & {\color{textTertiary}\rule{0.8cm}{0.4cm}} & \#7E8A9A & Metadane, daty, godziny i informacje drugorzędne. \\ \hline
+\/color\/text\/inverse & {\color{textInverse}\rule{0.8cm}{0.4cm}} & \#0B1220 & Tekst stosowany na jasnych akcentach. \\ \hline
+\/color\/text\/accent & {\color{textAccent}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Linki, wyróżnienia i teksty akcentujące. \\ \hline
+\/color\/text\/disabled & {\color{textDisabled}\rule{0.8cm}{0.4cm}} & \#5E6A78 & Teksty nieaktywne lub niedostępne. \\ \hline
+\end{tabular}
+\caption{Kolory tekstu i hierarchii informacji}
+\end{table}
+
+
+\subsection{Obramowania i separatory (Borders)}
+
+Kolory obramowań wykorzystywane są do oddzielania kart, sekcji, pól formularzy oraz aktywnych elementów interfejsu.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|l|p{6.5cm}|}
+\hline
+\textbf{Token} & \textbf{Próbka} & \textbf{HEX} & \textbf{Zastosowanie} \\ \hline
+\/color\/border\/strong & {\color{borderStrong}\rule{0.8cm}{0.4cm}} & \#3A475C & Mocniejsze krawędzie kontenerów i elementów UI. \\ \hline
+\/color\/border\/accent & {\color{borderAccent}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Fokus, wybór oraz aktywne obramowania. \\ \hline
+\end{tabular}
+\caption{Kolory obramowań i separatorów}
+\end{table}
+
+
+\subsection{System statusów (Status Feedback)}
+
+Kolory informacji zwrotnej zostały podzielone na stany powodzenia, ostrzeżenia, błędu oraz komunikatu informacyjnego. Każdy status posiada osobny kolor tła, tekstu i obramowania.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|l|}
+\hline
+\textbf{Typ statusu} & \textbf{Tło} & \textbf{Tekst} & \textbf{Bord.} & \textbf{Kod HEX tekstu} \\ \hline
+Success & \colorbox{successBg}{\phantom{XX}} & \colorbox{successText}{\phantom{XX}} & \colorbox{successBorder}{\phantom{XX}} & \#7EE2A8 \\ \hline
+Warning & \colorbox{warningBg}{\phantom{XX}} & \colorbox{warningText}{\phantom{XX}} & \colorbox{warningBorder}{\phantom{XX}} & \#F5C56B \\ \hline
+Error & \colorbox{errorBg}{\phantom{XX}} & \colorbox{errorText}{\phantom{XX}} & \colorbox{errorBorder}{\phantom{XX}} & \#FF8A9B \\ \hline
+Info & \colorbox{infoBg}{\phantom{XX}} & \colorbox{infoText}{\phantom{XX}} & \colorbox{infoBorder}{\phantom{XX}} & \#79D9F0 \\ \hline
+\end{tabular}
+\caption{Kolory informacji zwrotnej systemu}
+\end{table}
+
+
+\subsection{Wskaźniki ról użytkowników (Role Indicators)}
+
+Kolory ról użytkowników pozwalają szybko rozróżniać moduły systemu oraz elementy przypisane do konkretnych działów hotelu. Dzięki temu interfejs zachowuje spójność, a jednocześnie umożliwia intuicyjne rozpoznanie kontekstu danej funkcjonalności.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|c|l|l|}
+\hline
+\textbf{Token roli} & \textbf{Próbka} & \textbf{HEX} & \textbf{Dział} \\ \hline
+\/color\/role\/guest & {\color{roleGuest}\rule{0.8cm}{0.4cm}} & \#2EC5E8 & Gość hotelowy. \\ \hline
+\/color\/role\/housekeeping & {\color{roleHousekeeping}\rule{0.8cm}{0.4cm}} & \#7EE2A8 & Obsługa hotelowa. \\ \hline
+\/color\/role\/reception & {\color{roleReception}\rule{0.8cm}{0.4cm}} & \#C4CDD8 & Recepcja. \\ \hline
+\/color\/role\/kitchen & {\color{roleKitchen}\rule{0.8cm}{0.4cm}} & \#E9B44C & Kuchnia / Room Service. \\ \hline
+\/color\/role\/admin & {\color{roleAdmin}\rule{0.8cm}{0.4cm}} & \#A78BFA & Administrator. \\ \hline
+\/color\/role\/manager & {\color{roleManager}\rule{0.8cm}{0.4cm}} & \#60A5FA & Manager. \\ \hline
+\/color\/role\/maintenance & {\color{roleMaintenance}\rule{0.8cm}{0.4cm}} & \#F59E0B & Konserwator / Maintenance. \\ \hline
+\end{tabular}
+\caption{Kolory przypisane do ról użytkowników}
+\end{table}
+
+\section{Typografia}
+
+W projekcie French Riviera zastosowano trzy komplementarne kroje pisma, które wspólnie budują elegancki charakter systemu oraz zapewniają wysoką czytelność interfejsów na różnych urządzeniach. Dobór typografii został podporządkowany zarówno wymaganiom estetycznym, jak i zasadom projektowania interfejsów użytkownika.
+
+\subsection{Cormorant Garamond}
+
+Cormorant Garamond jest krojem szeryfowym wykorzystywanym przede wszystkim w elementach identyfikacji wizualnej marki. Czcionka została zastosowana w logo projektu oraz wybranych elementach o charakterze reprezentacyjnym. Jej klasyczna forma nawiązuje do eleganckich materiałów drukowanych oraz luksusowych marek hotelowych.
+
+\subsection{Playfair Display}
+
+Playfair Display pełni rolę głównego kroju nagłówków w projekcie. Czcionka charakteryzuje się wyraźnym kontrastem pomiędzy grubymi i cienkimi liniami, dzięki czemu dobrze sprawdza się przy prezentacji tytułów sekcji, nazw modułów oraz najważniejszych informacji. Jej zastosowanie pozwala podkreślić ekskluzywny charakter systemu French Riviera.
+
+\subsection{Inter}
+
+Inter stanowi podstawowy krój pisma wykorzystywany w interfejsach użytkownika. Został zastosowany we wszystkich treściach roboczych, formularzach, tabelach, przyciskach oraz komunikatach systemowych. Czcionka została zaprojektowana z myślą o środowiskach cyfrowych, dzięki czemu zapewnia wysoką czytelność zarówno na ekranach desktopowych, jak i mobilnych.
+
+\subsection{Hierarchia typograficzna}
+
+W celu zachowania spójności wizualnej zastosowano wielopoziomową hierarchię tekstu. Nagłówki najwyższego poziomu wykorzystują krój Playfair Display, natomiast treści użytkowe prezentowane są za pomocą czcionki Inter. Elementy identyfikacji wizualnej, w szczególności logo marki, wykorzystują krój Cormorant Garamond.
+
+Przyjęta struktura typograficzna pozwala użytkownikowi szybko rozróżniać najważniejsze informacje, jednocześnie zachowując elegancki charakter całego systemu.
+
+\section{Spacing i zaokrąglenia komponentów}
+
+Oprócz systemu kolorów projekt wykorzystuje również zestaw zdefiniowanych wartości odstępów (spacing) oraz promieni zaokrągleń (border radius). Takie podejście pozwala zachować spójność wizualną wszystkich widoków oraz ułatwia projektowanie nowych komponentów zgodnie z zasadami Design Systemu.
+
+\subsection{System odstępów (Spacing)}
+
+W projekcie wykorzystano wielostopniową skalę odstępów opartą na wartościach od 4 do 64 pikseli. Poszczególne wartości wykorzystywane są do definiowania marginesów, odstępów pomiędzy sekcjami, kartami oraz elementami formularzy.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Token} & \textbf{Wartość} \\ \hline
+space-4 & 4 px \\ \hline
+space-8 & 8 px \\ \hline
+space-12 & 12 px \\ \hline
+space-16 & 16 px \\ \hline
+space-24 & 24 px \\ \hline
+space-32 & 32 px \\ \hline
+space-40 & 40 px \\ \hline
+space-48 & 48 px \\ \hline
+space-64 & 64 px \\ \hline
+\end{tabular}
+\caption{System odstępów wykorzystany w projekcie}
+\end{table}
+
+\subsection{System zaokrągleń (Border Radius)}
+
+W celu zachowania nowoczesnego wyglądu interfejsu zastosowano spójny system zaokrągleń komponentów. Wartości promieni wykorzystywane są głównie dla kart, przycisków, formularzy oraz okien dialogowych.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Token} & \textbf{Wartość} \\ \hline
+radius-8 & 8 px \\ \hline
+radius-12 & 12 px \\ \hline
+radius-16 & 16 px \\ \hline
+radius-24 & 24 px \\ \hline
+\end{tabular}
+\caption{System zaokrągleń komponentów}
+\end{table}
+
+\section{Assety projektu}
+\subsection{Ikony}
+
+W projekcie wykorzystano zestaw ikon pochodzący z biblioteki Lucide Icons. Biblioteka została wybrana ze względu na nowoczesny wygląd, spójny styl graficzny oraz dużą liczbę dostępnych ikon odpowiadających potrzebom systemu hotelowego.
+
+Ikony wykorzystywane są między innymi w nawigacji, panelach zarządzania, formularzach oraz modułach komunikacyjnych.
+
+Źródło:
+\url{https://lucide.dev/icons/}
+
+\subsection{Grafiki generowane z wykorzystaniem sztucznej inteligencji}
+
+W celu zachowania spójności wizualnej projektu część materiałów graficznych została wygenerowana przy użyciu narzędzia ChatGPT. Wygenerowane obrazy pełniły rolę materiałów ilustracyjnych wykorzystywanych w interfejsach użytkownika oraz prezentacji koncepcji wizualnej hotelu French Riviera.
+
+Zastosowanie generatywnej sztucznej inteligencji pozwoliło uzyskać jednolity styl graficzny wszystkich materiałów oraz przyspieszyło proces tworzenia zasobów wizualnych projektu.
+
+Przykładowe obrazy wykorzystane w projekcie przedstawiono poniżej.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/assets/napoj_1.png}
+    \caption{Przykładowa grafika wygenerowana przy użyciu ChatGPT}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/assets/sniadanie_4.png}
+    \caption{Przykładowa grafika wygenerowana przy użyciu ChatGPT}
+\end{figure}
+
+\section{Podsumowanie}
+
+Opracowany system projektowy stanowi fundament całego projektu French Riviera i pozwala na zachowanie pełnej spójności wizualnej pomiędzy wszystkimi modułami aplikacji. Zdefiniowana paleta kolorystyczna, system typografii, zestaw odstępów, zaokrągleń oraz wspólne zasady wykorzystania komponentów umożliwiły stworzenie jednolitego środowiska użytkownika niezależnie od roli oraz urządzenia końcowego.
+
+Wykorzystanie Design Systemu w środowisku Figma znacząco usprawniło proces projektowania interfejsów oraz pozwoliło na efektywne zarządzanie wspólnymi elementami projektu. Dzięki zastosowaniu zmiennych projektowych (Design Tokens) możliwe było zachowanie konsekwencji wizualnej podczas tworzenia kolejnych ekranów oraz prototypów.
+
+Przygotowana identyfikacja wizualna została następnie wykorzystana podczas implementacji wybranych widoków w technologiach HTML, CSS oraz JavaScript. Pozwoliło to zweryfikować poprawność przyjętych założeń projektowych oraz ocenić stopień zgodności implementacji z projektami przygotowanymi w środowisku Figma.
+
+Finalnie opracowany system projektowy stworzył spójne, nowoczesne oraz responsywne środowisko interfejsów użytkownika odpowiadające potrzebom wszystkich grup użytkowników systemu French Riviera.
